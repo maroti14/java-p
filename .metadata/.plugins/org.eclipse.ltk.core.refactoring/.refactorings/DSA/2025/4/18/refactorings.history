@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;linear.search.SearchInArray.java&apos; to &apos;SearchInRange.java&apos;&#x0D;&#x0A;- Original project: &apos;DSA&apos;&#x0D;&#x0A;- Original element: &apos;linear.search.SearchInArray.java&apos;&#x0D;&#x0A;- Renamed element: &apos;linear.search.SearchInRange.java&apos;" description="Rename compilation unit &apos;SearchInArray.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src&lt;linear.search{SearchInArray.java" name="SearchInRange.java" references="false" stamp="1746023525087" version="1.0"/>
+</session>

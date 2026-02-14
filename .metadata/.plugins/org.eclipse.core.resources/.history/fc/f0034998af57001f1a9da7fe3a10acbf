@@ -1,0 +1,19 @@
+package all_practics;
+
+public class Pattern {
+	
+	void Add() {
+		for(int r=1;r<=5;r++) {
+			for(char c='A';c<='E';c++) {
+				System.out.print(" "+c);
+			}
+			System.out.println();
+		}
+	}
+	
+	public static void main(String[] args) {
+		Pattern a1 =new Pattern();
+		a1.Add();
+	}
+
+}

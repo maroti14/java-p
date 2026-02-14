@@ -1,0 +1,11 @@
+package string11;
+
+public class TestRev extends TestRevv  {
+	
+	public static void main(String[] args) {
+		
+		TestRevv t=new TestRevv();
+		t.a1("maroti");
+	}
+
+}

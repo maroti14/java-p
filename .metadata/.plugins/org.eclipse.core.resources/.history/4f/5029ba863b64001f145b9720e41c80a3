@@ -1,0 +1,19 @@
+package series;
+
+public class Series_3_6_12_24 {
+	public static void main(String[] args) {
+		
+		int n=4;
+		int c;
+		
+		for(int a=0;a<5;a++) {
+//			System.out.print(n+" ");
+			System.out.println(c);
+//			n*=2;
+		    c=n*2;
+			
+		}
+	
+	}
+
+}

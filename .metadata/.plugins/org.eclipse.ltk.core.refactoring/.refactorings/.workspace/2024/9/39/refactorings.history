@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;D&apos; to &apos;Most_Important&apos;" description="Rename resource &apos;D&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/D" name="Most_Important" stamp="1727197817446" updateReferences="true"/>
+</session>

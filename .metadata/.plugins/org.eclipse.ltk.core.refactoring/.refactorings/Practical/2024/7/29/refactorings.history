@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.filehandling.File_Write&apos; to &apos;File_Printer&apos;&#x0D;&#x0A;- Original project: &apos;Practical&apos;&#x0D;&#x0A;- Original element: &apos;com.filehandling.File_Write&apos;&#x0D;&#x0A;- Renamed element: &apos;com.filehandling.File_Printer&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;File_Write&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;com.filehandling{File_Write.java[File_Write" matchStrategy="1" name="File_Printer" qualified="false" references="true" similarDeclarations="false" stamp="1721375300329" textual="false" version="1.0"/>
+</session>

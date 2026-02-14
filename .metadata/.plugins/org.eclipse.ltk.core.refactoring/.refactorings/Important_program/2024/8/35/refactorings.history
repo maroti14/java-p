@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;series.Seri10to10000&apos; to &apos;AllSeries&apos;&#x0D;&#x0A;- Original project: &apos;Important_program&apos;&#x0D;&#x0A;- Original element: &apos;series.Seri10to10000&apos;&#x0D;&#x0A;- Renamed element: &apos;series.AllSeries&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Seri10to10000&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;series{Seri10to10000.java[Seri10to10000" matchStrategy="1" name="AllSeries" qualified="false" references="true" similarDeclarations="false" stamp="1724590645597" textual="false" version="1.0"/>
+</session>

@@ -1,0 +1,17 @@
+package fileHandling;
+
+import java.io.File;
+
+public class FileC {
+	
+	public static void main(String[] args) {
+		File file=new File("maroti.txt");
+		
+		try {
+			file.createNewFile();
+			System.out.println("file createsd");
+		}
+		
+	}
+
+}

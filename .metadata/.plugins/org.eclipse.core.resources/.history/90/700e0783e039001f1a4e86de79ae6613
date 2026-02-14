@@ -1,0 +1,9 @@
+package string11;
+
+public class TestRev extends TestRevv  {
+	
+	public static void main(String[] args) {
+		StringBuilder ss=new StringBuilder(name);
+	}
+
+}

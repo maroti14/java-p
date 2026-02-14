@@ -1,0 +1,11 @@
+#Fri Feb 13 11:12:37 IST 2026
+ct=jbt
+a=finishWizard
+c=0
+s=0
+d=1770961357146
+v=2.3.100
+vl=How many times the 'Finish' button pressed during the day
+cmp=usage
+cl=org.eclipse.jdt.internal.ui.wizards.NewClassCreationWizard
+l=Wizard class name

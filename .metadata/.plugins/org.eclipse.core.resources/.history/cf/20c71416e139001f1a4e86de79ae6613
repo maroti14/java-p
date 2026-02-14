@@ -1,0 +1,16 @@
+package string11;
+
+public class TestRevv {
+	
+	void a1(String n) {
+		System.out.println("normal==>"+n);
+		
+		StringBuilder s=new StringBuilder(n);
+		System.out.println("String BBB  "+s);
+		
+		s.reverse();
+		System.out.println(s);
+		
+	}
+
+}

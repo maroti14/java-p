@@ -1,0 +1,19 @@
+package pattern_1;
+
+public class Pattern1 {
+	
+	void chara() {
+		for(int r=1;r<=5;r++) {
+			for(char c='A';c<='E';c++) {					
+				System.out.print(" "+c);
+			}
+			System.out.println();
+		}
+	}
+	
+	public static void main(String[] args) {
+		Pattern1 p=new Pattern1();
+		p.chara();
+	}
+
+}

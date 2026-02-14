@@ -1,0 +1,7 @@
+package com.string;
+
+public class String_Buff {
+	
+	StringBuffer a=new StringBuffer()
+
+}

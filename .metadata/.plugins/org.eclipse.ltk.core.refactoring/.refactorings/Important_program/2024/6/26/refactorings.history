@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;examQuetion.Sring&apos; to &apos;String_palondrom&apos;&#x0D;&#x0A;- Original project: &apos;Important_program&apos;&#x0D;&#x0A;- Original element: &apos;examQuetion.Sring&apos;&#x0D;&#x0A;- Renamed element: &apos;examQuetion.String_palondrom&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Sring&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;examQuetion{Sring.java[Sring" matchStrategy="1" name="String_palondrom" qualified="false" references="true" similarDeclarations="false" stamp="1719387743804" textual="false" version="1.0"/>
+</session>

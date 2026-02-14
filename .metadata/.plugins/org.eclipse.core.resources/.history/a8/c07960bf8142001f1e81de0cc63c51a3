@@ -1,0 +1,17 @@
+package com.string;
+
+public class Inbuild__ {
+	
+	public static void main(String[] args) {
+		
+		String a="i love java programing ";
+		
+//		System.out.println(a.charAt(10));
+//		System.out.println(a.codePointAt(10));
+		String b="hello";
+//		System.out.println(a.concat(b));
+		System.out.println(a.contains(b));
+		
+	}
+
+}

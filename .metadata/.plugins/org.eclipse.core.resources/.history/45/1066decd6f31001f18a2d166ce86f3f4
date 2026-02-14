@@ -1,0 +1,13 @@
+package exception;
+
+public class Myexception {
+	private String msg;
+	
+	public Myexception() {
+		
+	}
+	public  Myexception(String msg) {
+		this.msg=msg;
+	}
+
+}

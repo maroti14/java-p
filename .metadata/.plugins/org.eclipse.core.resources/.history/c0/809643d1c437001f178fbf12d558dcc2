@@ -1,0 +1,12 @@
+package hashmap1;
+
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.Map;
+import java.util.Set;
+
+public class Key_Value {
+	public static void main(String[] args) {
+		Map a=new HashMap();
+	}
+}

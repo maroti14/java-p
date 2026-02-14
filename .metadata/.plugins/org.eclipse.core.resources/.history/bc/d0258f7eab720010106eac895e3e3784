@@ -1,0 +1,19 @@
+package com.tka.fli;
+
+public class SumOfAddDigits {
+	
+	public static int sumOfSddDigit(int num) {
+		
+		// num=12345
+		while((num\10)!=0) {
+			
+		}
+		
+	}
+	
+	public static void main(String[] args) {
+		
+		
+		
+	}
+}

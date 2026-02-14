@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;practicsAll_JAVA.Array&apos; to &apos;Even_index&apos;&#x0D;&#x0A;- Original project: &apos;Important_program&apos;&#x0D;&#x0A;- Original element: &apos;practicsAll_JAVA.Array&apos;&#x0D;&#x0A;- Renamed element: &apos;practicsAll_JAVA.Even_index&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Array&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;practicsAll_JAVA{Array.java[Array" matchStrategy="1" name="Even_index" qualified="false" references="true" similarDeclarations="false" stamp="1721666803597" textual="false" version="1.0"/>
+</session>

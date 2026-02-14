@@ -1,0 +1,24 @@
+package com.string;
+
+public class String_Buff {
+	String a1;
+	StringBuffer a=new StringBuffer(a1);
+	
+	void Add() {
+		System.out.println(a);
+		a.reverse().toString();
+		
+		if(a1.equals(a)) {
+			System.out.println("palindrom");
+		}else {
+			System.out.println("not");
+		}
+	}
+	
+
+	public static void main(String[] args) {
+		String_Buff a1=new  String_Buff();
+		a1.Add();
+		
+	}
+}

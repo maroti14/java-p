@@ -1,0 +1,9 @@
+package string11;
+
+public class TestRevv {
+	
+	void a1(String n) {
+		System.out.println("normal==>"+n);
+	}
+
+}
